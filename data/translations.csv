@@ -1,0 +1,64 @@
+id,es,en,pt
+title,Progreso del Plan de Accion Regional sobre Inteligencia Epidemiologica,Progress on the Regional Action Plan on Epidemic Intelligence,Progresso no Plano de Acao Regional sobre Inteligencia Epidemiologica
+dashboard_eyebrow,Tablero de seguimiento OPS,PAHO monitoring dashboard,Tabuleiro de acompanhamento OPAS
+dashboard_title,Progreso del Plan de Accion Regional sobre Inteligencia Epidemiologica,Progress on the Regional Action Plan on Epidemic Intelligence,Progresso no Plano de Acao Regional sobre Inteligencia Epidemiologica
+dashboard_subtitle,Seguimiento visual del progreso por linea estrategica e indicadores en los paises de las Americas.,Visual monitoring of strategic-line and indicator progress across countries in the Americas.,Monitoramento visual do progresso por linha estrategica e indicadores nos paises das Americas.
+analysis_mode,Tipo de analisis,Analysis mode,Tipo de analise
+language_label,Idioma,Language,Idioma
+footer_right,Version 1.0,Version 1.0,Versao 1.0
+footer_copy,(c) 2025 OPS/OMS,(c) 2025 PAHO/WHO,(c) 2025 OPAS/OMS
+all,Todos,All,Todos
+country_filters,Filtros de pais,Country filters,Filtros de pais
+sel_country,Seleccionar pais,Select country,Selecionar pais
+sel_indicator,Seleccionar indicador,Select indicator,Selecionar indicador
+strategic_line_dictionary,Diccionario de lineas estrategicas,Strategic line dictionary,Dicionario de linhas estrategicas
+progress_by_target,Resumen de avance,Progress summary,Resumo do progresso
+distribution,Distribucion,Distribution,Distribuicao
+indicator_details,Detalle de indicadores,Indicator details,Detalhe de indicadores
+tooltip_help,Pase el cursor sobre los textos subrayados para ver la descripcion completa.,Hover over underlined text to view the full description.,Passe o cursor sobre os textos sublinhados para ver a descricao completa.
+strategic_line_filter,Filtrar por linea estrategica,Filter by strategic line,Filtrar por linha estrategica
+total_indicators,Total de indicadores,Total indicators,Total de indicadores
+total_countries_base,Total paises base,Total base countries,Total de paises base
+in_baseline,En avance (baseline),Progressed (baseline),Em progresso (baseline)
+in_target,Pendientes (target),Pending (target),Pendentes (target)
+baseline_pct,% avance,% progressed,% em progresso
+target_pct,% pendiente,% pending,% pendente
+no_information,Sin informacion,No information,Sem informacao
+status,Estado,Status,Status
+strategic_line,Linea estrategica,Strategic line,Linha estrategica
+count,Cantidad,Count,Quantidade
+by_strategic_line,Por linea estrategica,By strategic line,Por linha estrategica
+by_country,Por pais,By country,Por pais
+indicator,Indicador,Indicator,Indicador
+by_indicator_grouped,Por indicador,By indicator grouped,Por indicador agrupado
+line_prefix,Linea,Line,Linha
+description,Descripcion,Description,Descricao
+indicator_code,Codigo del indicador,Indicator code,Codigo do indicador
+indicator_type,Tipo de indicador,Indicator type,Tipo de indicador
+line_number,Numero de linea,Line number,Numero da linha
+activity,Actividad,Activity,Atividade
+objective,Objetivo,Objective,Objetivo
+baseline_flag,% de avance,Baseline progress flag,% de progresso baseline
+target_flag,% pendiente,Target pending flag,% pendente target
+progress_map,Mapa de avance,Progress map,Mapa de progresso
+indicator_chart_total_32,Grafica por indicador base 32 paises,Status by indicator (32-country base),Grafico por indicador base de 32 paises
+indicator_summary_table,Tabla resumen por indicador,Indicator summary table,Tabela resumo por indicador
+regional_progress_comments,Avances regionales y comentarios,Regional progress and comments,Avancos regionais e comentarios
+unique_countries_baseline,Paises unicos en avance,Unique countries progressed,Paises unicos em progresso
+unique_countries_target,Paises unicos pendientes,Unique countries pending,Paises unicos pendentes
+average_progress,Avance promedio,Average progress,Progresso medio
+unique_countries_max32,Numero de paises unicos max 32,Number of unique countries max 32,Numero de paises unicos max 32
+no_data_line,Sin datos en esta linea,No data in this line,Sem dados nesta linha
+countries_baseline,Paises en avance,Progressed countries,Paises em progresso
+countries_target,Paises pendientes,Pending countries,Paises pendentes
+countries_no_information,Paises sin informacion,Countries with no information,Paises sem informacao
+progress_percent,% avance,% progress,% progresso
+progress_label,Avance,Progress,Progresso
+no_operational_update,Sin actualizacion operativa,No operational update,Sem atualizacao operacional
+no_regional_progress,No hay avance regional ni comentarios documentados para esta linea.,No regional progress or documented comments for this line.,Nao ha progresso regional nem comentarios documentados para esta linha.
+baseline_doc,Linea base documental,Document baseline,Linha de base documental
+target_doc,Meta documental,Document target,Meta documental
+current_value,Valor actual,Current value,Valor atual
+reporting_period,Periodo de reporte,Reporting period,Periodo de reporte
+data_source,Fuente de datos,Data source,Fonte de dados
+updated_at,Fecha de actualizacion,Updated at,Data de atualizacao
